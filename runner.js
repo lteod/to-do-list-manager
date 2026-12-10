@@ -14,11 +14,11 @@ import { showStatistics } from "./showStatistics.js";
 
 console.log("\n\x1b[1;32mPositive application flow\x1b[0m")
 
-addTasks("Learn Arrays", "medium");
-addTasks("Learn Functions", "low");
-addTasks("Learn JavaScript");
-addTasks("Enjoy Javascript!");
-addTasks("Learn OOP")
+addTask("Learn Arrays", "medium");
+addTask("Learn Functions", "low");
+addTask("Learn JavaScript");
+addTask("Enjoy Javascript!");
+addTask("Learn OOP")
 sortByName();
 console.log('\nTASKS:\n');
 showTasks();
