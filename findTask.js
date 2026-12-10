@@ -10,9 +10,9 @@ export function findTask(search_term){
     }
     if (search_tasks.length > 0) {
         console.log(`\nHere are all tasks with keyword: "${search_term}"`, search_tasks);
-        return search_tasks;
     }
     else {
         console.log(`\nThere are no tasks for search term: "${search_term}"`);
     }
+    return search_tasks;
 }

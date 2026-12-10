@@ -1,8 +1,8 @@
 import { tasks } from "./tasks.js";
 
-export function addTasks(title, priority = 'high', dueDate = '2027-10-15'){
-  if (title == '' || title == ' ') {
-    console.log("\nInvalid title. Please enter the title with at least one character.");
+export function addTask(title, priority = 'high', dueDate = '2027-10-15'){
+  if (!title || title.trim() === '') {
+    console.log('Invalid title. Task title cannot be empty.');
     return;
   }
   

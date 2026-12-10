@@ -1,4 +1,4 @@
-import { addTasks } from "./addTask.js";
+import { addTask } from "./addTask.js";
 import { countCompletedTasks } from "./countCompletedTasks.js";
 import { countTasks } from "./countTasks.js";
 import { markCompleted } from "./markCompleted.js";

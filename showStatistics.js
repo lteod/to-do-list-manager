@@ -5,7 +5,10 @@ export function showStatistics(){
     const totalTasks = countTasks();
     const completedTasks = countCompletedTasks();
     const openTasks = totalTasks - completedTasks;
-    const completionRate = (completedTasks / totalTasks) * 100;
+    
+    const completionRate = totalTasks === 0
+    ? 0
+    : (completedTasks / totalTasks) * 100;
     
     console.log(`\nSTATISTICS:\n`);
     console.log(`Total Tasks: ${totalTasks}`);
