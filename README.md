@@ -24,7 +24,7 @@ Each task is represented by an object containing an `id` (number), `title` (stri
 
 | Function | What it does |
 |---|---|
-| `addTasks(title, priority, dueDate)` | Adds a new task with a unique ID, an incomplete status, a priority, and a due date. |
+| `addTask(title, priority, dueDate)` | Adds a new task with a unique ID, an incomplete status, a priority, and a due date. |
 | `showTasks()` | Displays all tasks with their IDs, titles, and completion statuses. |
 | `markCompleted(id)` | Marks a task as completed using its ID. |
 | `removeTask(id)` | Removes a task by ID and displays a confirmation message. |
@@ -41,6 +41,28 @@ Each task is represented by an object containing an `id` (number), `title` (stri
 - Empty or whitespace-only task titles are rejected.
 - An ID that does not exist produces an error message when attempting to complete or remove a task.
 - Searching for a keyword with no matches displays an appropriate message.
+
+## Demonstration
+
+`runner.js` runs the application in two parts: a positive application flow and a set of validation rules. The screenshots below show the real console output of one run of the program.
+
+### Positive application flow: tasks, completing, removing, counting, and searching
+
+Tasks are added and sorted alphabetically by title, then displayed with their completion status (`[x]` for completed, `[ ]` for open). Task 3 is marked as completed, task 1 is removed, and the total and completed counts are printed. Searching for `"Loops"` and `"javascript"` returns the matching tasks, and the second search shows that matching is not case-sensitive.
+
+[![Console output: sorted task list, marking a task completed, removing a task, task counts, and search results](screenshots/Screenshot%202026-12-10%20at%206.39.21%E2%80%AFPM.png)](screenshots/Screenshot%202026-12-10%20at%206.39.21%E2%80%AFPM.png)
+
+### Positive application flow: statistics and export
+
+After sorting by priority, the statistics block shows the total, completed, and open tasks and the completion rate. The tasks are then exported as a formatted JSON string.
+
+[![Console output: task statistics and the exported JSON string](screenshots/Screenshot%202026-12-10%20at%206.39.42%E2%80%AFPM.png)](screenshots/Screenshot%202026-12-10%20at%206.39.42%E2%80%AFPM.png)
+
+### Validation rules
+
+Empty and whitespace-only titles are rejected. Removing or completing a task with an ID that does not exist produces an error message, and searching for a keyword with no matches displays a message instead of an empty result.
+
+[![Console output: validation messages for empty titles, missing IDs, and a search with no results](screenshots/Screenshot%202026-12-10%20at%206.40.04%E2%80%AFPM.png)](screenshots/Screenshot%202026-12-10%20at%206.40.04%E2%80%AFPM.png)
 
 ## Challenges Encountered
 
