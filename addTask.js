@@ -2,7 +2,7 @@ import { tasks } from "./tasks.js";
 
 export function addTask(title, priority = 'high', dueDate = '2027-10-15'){
   if (!title || title.trim() === '') {
-    console.log('Invalid title. Task title cannot be empty.');
+    console.log('\nInvalid title. Task title cannot be empty.');
     return;
   }
   
