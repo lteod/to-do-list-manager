@@ -6,33 +6,39 @@ import { removeTask } from "./removeTask.js";
 import { showTasks } from "./showTasks.js";
 import { findTask  } from "./findTask.js";
 import { exportTasks  } from "./exportTasks.js";
+import { sortByPriority } from "./sortByPriority.js";
+import { sortByName } from "./sortByName.js";
+import { showStatistics } from "./showStatistics.js";
 
 // Positive application flow
 
 console.log("\n\x1b[1;32mPositive application flow\x1b[0m")
 
-addTasks("Learn Arrays")
-addTasks("Learn Functions")
-addTasks("Learn JavaScript")
-addTasks("Enjoy Javascript!")
-console.log('\nTASKS:\n')
-showTasks()
-markCompleted(3)
+addTasks("Learn Arrays", "medium");
+addTasks("Learn Functions", "low");
+addTasks("Learn JavaScript");
+addTasks("Enjoy Javascript!");
+sortByName();
+console.log('\nTASKS:\n');
+showTasks();
+markCompleted(3);
 removeTask(1);
-countTasks();
-countCompletedTasks();
+console.log(`\nTotal tasks: ${countTasks()}`);
+console.log (`\nCompleted tasks: ${countCompletedTasks()}`)
 findTask("Loops");
 findTask("javascript");
-console.log(`\nExport tasks:\n ${exportTasks()}`);
+sortByPriority();
+showStatistics();
+console.log(`\nEXPORT TASKS:\n\n ${exportTasks()}`);
 
 
 // Validation Rules
 
-console.log("\n\x1b[1;31mValidation Rules\x1b[0m")
+console.log("\n\x1b[1;31mValidation Rules\x1b[0m");
 
 addTasks('');  
 addTasks(' ');
-removeTask(99);
+removeTask(999);
 markCompleted(105)
 findTask("Have some coffee");
 

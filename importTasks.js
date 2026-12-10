@@ -1,3 +1,3 @@
 export function importTasks(jsonString) {
-    return JSON.parse(jsonString)
+    JSON.parse(jsonString)
 }

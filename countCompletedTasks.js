@@ -7,5 +7,5 @@ export function countCompletedTasks() {
         completedTasks += 1
       }
     }
-    return console.log (`\nCompleted tasks: ${completedTasks}`)
+    return completedTasks
 }
