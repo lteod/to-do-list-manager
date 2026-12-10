@@ -1,4 +1,4 @@
-import { addTasks } from "./addTasks.js";
+import { addTasks } from "./addTask.js";
 import { countCompletedTasks } from "./countCompletedTasks.js";
 import { countTasks } from "./countTasks.js";
 import { markCompleted } from "./markCompleted.js";
@@ -18,6 +18,7 @@ addTasks("Learn Arrays", "medium");
 addTasks("Learn Functions", "low");
 addTasks("Learn JavaScript");
 addTasks("Enjoy Javascript!");
+addTasks("Learn OOP")
 sortByName();
 console.log('\nTASKS:\n');
 showTasks();

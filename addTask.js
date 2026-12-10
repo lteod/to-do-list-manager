@@ -6,7 +6,7 @@ export function addTasks(title, priority = 'high', dueDate = '2027-10-15'){
     return;
   }
   
-let new_id = tasks.length > 0
+const new_id = tasks.length > 0
 ? Math.max(...tasks.map(task => task.id)) + 1
 : 1
 
