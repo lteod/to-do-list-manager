@@ -37,8 +37,8 @@ console.log(`\nEXPORT TASKS:\n\n ${exportTasks()}`);
 
 console.log("\n\x1b[1;31mValidation Rules\x1b[0m");
 
-addTasks('');  
-addTasks(' ');
+addTask('');  
+addTask('   ');
 removeTask(999);
 markCompleted(105)
 findTask("Have some coffee");
